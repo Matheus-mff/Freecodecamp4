@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Favorite Gadget</title>
+<link rel="stylesheet" href="styles.css">
+    </head>
+
+<body>
+<!-- Header -->
+  <header id="header">
+  <img id="header-img" src="https://cdn-icons-png.flaticon.com/512/2983/2983773.png" alt="product-logo" width="50%">
+  
+<!-- navbar --> 
+  <nav id="nav-bar" role="navigation" aria-label="Primary">
+    <a class="nav-link" href="#features">Features</a>
+    <a class="nav-link" href="#pricing">Pricing</a>
+    <a class="nav-link" href="#contact">Contact</a>
+    </nav>
+
+ <!-- hero -->   
+    <h1 class="hero-title">Discover Your Next Favorite App</h1>
+    <p class="hero-subtitle">Boost your productivity and stay organized effortlessly.</p>
+    <a href="#signup" class="btn-cta">Get Started</a>
+  </header>
+  
+  <!-- video -->
+  <main>
+  <section id="video-section" aria-labelledby="video-heading">
+    <h2 id="video-heading">See How It Works</h2>
+    <iframe
+    id="video" 
+    width="560" 
+    height="315" 
+    src="https://www.youtube.com/embed/3JluqTojuME" 
+    title="Product demo video"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen>
+  </iframe>
+  </section>
+
+  <!-- features section -->
+  <section id="features" class="content-section" aria-labelledby="features-heading">
+    <h2>Features</h2>
+    <ul>
+    <li>Intuitive user interface that saves time</li>
+    <li>Seamless integration with popular apps</li>
+    <li>Real-time notifications and updates</li>
+    <li>Customizable dashboards for every workflow</li>
+    <li>Secure cloud storage for all your data</li>
+  </ul>
+  </section>
+
+  <!-- pricing section -->
+  <section id="pricing" class="content-section" aria-labelledby="pricing-heading">
+    <h2 id="pricing-heading">Pricing</h2>
+
+    <article class="price-plan" aria-labelledby="plan-basic">
+      <h3 id="plan-basic">Basic</h3>
+      <p>Free forever, perfect for individuals starting out.</p>
+    <p>$0/month</p>
+  </article>
+
+  <article class="price-plan" aria-labelledby="plan-pro">
+    <h3 id="plan-pro">Pro</h3>
+    <p>Advanced tools for professionals who need more power.</p>
+    <p>$9.99/month</p>
+  </article>
+
+  <article class="price-plan" aria-labelledby="plan-enterprise">
+    <h3 id="plan-enterprise">Enterprise</h3>
+    <p>Full suite for teams and organizations with priority support.</p>
+    <p>Contact us</p>
+  </article>
+  </section>
+
+  <!-- contact section -->
+  <section id="contact" class="content-section" aria-labelledby="contact-heading">
+    <h2 id="contact-heading">Contact</h2>
+    <p>Have questions or want a demo? Reach out to us anytime.</p>
+  <ul>
+    <li>Email: <a href="mailto:support@myapp.com">support@myapp.com</a></li>
+    <li>Phone: +1 (555) 123-4567</li>
+    <li>Address: 123 Productivity Ave, Tech City</li>
+  </ul>
+</section>
+
+<!-- sign-up section -->
+<section id="signup" class="content-section" aria-labelledby="signup-heading">
+  <h2 id="signup-heading">Sign up For Updates</h2>
+  <p>Get the latest features, news, and exclusive offers straight to your inbox.</p>
+
+  <form id="form" action="https://www.freecodecamp.com/email-submit" method="POST" aria-label="Sign up form">
+   <label for="email">Email address</label>
+    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+    <input type="submit" id="submit" value="Subscribe">
+  </form>
+</section>
+</main>
+
+<footer>
+   <p>© 2025 Favorite Gadge. All rights reserved.</p>
+  </footer>
+ </body>
+</html>
